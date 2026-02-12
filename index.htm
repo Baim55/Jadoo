@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="src/output.css" />
+    <link rel="stylesheet" href="src/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="bg-[#fffefe]">
+      <div id="fixmobil" class="top-0 left-0 right-0">
+        <div class="lg:hidden px-4 py-10" id="mobilnav">
+          <div class="px-4 flex justify-between items-center">
+            <a href="" id="logo"><img src="src/img/logo.svg" alt="" /></a>
+            <div
+              class="menu-icon flex items-center justify-center border border-[#e5d8c4] w-13 h-9 rounded-[5px]"
+              onclick="menuOpen()"
+            >
+              <i class="fa-solid fa-bars text-xl text-[#212832]"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        id="menubar"
+        style="top: -100%"
+        class="mobilmenu-list bg-[#f0f4f9] fixed w-[100%] h-[50%] z-[10000]"
+      >
+        <div class="flex justify-end mr-10 mt-10">
+          <i
+            onclick="menuOpen()"
+            class="fa-solid fa-x font-bold text-[#f1a501]"
+          ></i>
+        </div>
+        <ul class="flex flex-col justify-center">
+          <li class="px-[28px] py-[10px]">
+            <a
+              href=""
+              class="p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+              >Service</a
+            >
+          </li>
+          <li class="px-[28px] py-[10px]">
+            <a
+              href=""
+              class="p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+              >Destination</a
+            >
+          </li>
+          <li class="px-[28px] py-[10px]">
+            <a
+              href=""
+              class="p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+              >Booking</a
+            >
+          </li>
+          <li class="px-[28px] py-[10px]">
+            <a
+              href=""
+              class="p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+              >Testimonial</a
+            >
+          </li>
+          <li class="px-[28px] py-[10px]">
+            <a
+              href=""
+              class="p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+              >Login</a
+            >
+          </li>
+          <li class="px-[28px] py-[10px]">
+            <a
+              href=""
+              class="py-[6px] px-3 font-medium text-[#212832] border border-[#212832] rounded-[5px] hover:bg-[#212832] hover:text-white duration-200"
+              >Sign up</a
+            >
+          </li>
+          <li class="px-[28px] py-[10px]">
+            <a
+              href=""
+              class="py-2 pr-4 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+              >EN<i class="fa-solid fa-caret-down"></i
+            ></a>
+          </li>
+        </ul>
+      </div>
+
+      <div id="fixdesktop" class="top-0 left-0 right-0">
+        <div class="container">
+          <div
+            class="hidden lg:flex py-10 px-4 justify-between items-center"
+            id="desktopnav"
+          >
+            <a href="" id="logo"><img src="src/img/logo.svg" alt="" /></a>
+            <ul class="flex justify-center">
+              <li class="md:px-[16px] lg:px-[28px]">
+                <a
+                  href=""
+                  class="whitespace-nowrap inline-flex items-center p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+                  >Service</a
+                >
+              </li>
+              <li class="md:px-[16px] lg:px-[28px]">
+                <a
+                  href=""
+                  class="whitespace-nowrap inline-flex items-center p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+                  >Destination</a
+                >
+              </li>
+              <li class="md:px-[16px] lg:px-[28px]">
+                <a
+                  href=""
+                  class="whitespace-nowrap inline-flex items-center p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+                  >Booking</a
+                >
+              </li>
+              <li class="md:px-[16px] lg:px-[28px]">
+                <a
+                  href=""
+                  class="whitespace-nowrap inline-flex items-center p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+                  >Testimonial</a
+                >
+              </li>
+              <li class="md:px-[16px] lg:px-[28px]">
+                <a
+                  href=""
+                  class="whitespace-nowrap inline-flex items-center p-2 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+                  >Login</a
+                >
+              </li>
+              <li class="md:px-[16px] lg:px-[28px]">
+                <a
+                  href=""
+                  class="whitespace-nowrap inline-flex items-center py-[6px] px-3 font-medium text-[#212832] border border-[#212832] rounded-[5px] hover:bg-[#212832] hover:text-white duration-200"
+                  >Sign up</a
+                >
+              </li>
+              <li class="md:px-[16px] lg:px-[28px]">
+                <a
+                  href=""
+                  class="whitespace-nowrap inline-flex items-center py-2 pr-4 font-medium text-[#212832] hover:text-[#f1a501] duration-200"
+                  >EN<i class="fa-solid fa-caret-down"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="hero container">
+        <div class="lg:flex">
+          <div class="px-[16px] lg:order-2 lg:w-[50%]">
+            <img src="src/img/hero-img.png" alt="" class="pt-10" />
+          </div>
+          <div class="py-12 px-4 text-center lg:text-left lg:w-[45%]">
+            <h4 class="text-[20px] text-[#df6951] mb-[16px] font-bold">
+              Best Destinations around the world
+            </h4>
+            <h1
+              class="hero-title relative volkhov text-[46px] lg:text-[74px] mb-[5px] text-[#181e4b] font-bold"
+            >
+              <span class="title-line relative">Travel, enjoy</span> and live a
+              new and full life
+            </h1>
+            <p class="text-[#5e6282] mb-[29px] font-semibold">
+              Built Wicket longer admire do barton vanity itself do in
+              it.Preferred to sportsmen it engrossed listening. Park gatesell
+              they west hard for the.
+            </p>
+            <div class="flex flex-col lg:flex-row lg:gap-7">
+              <a
+                href=""
+                class="w-fit mx-auto lg:mx-0 mb-[16px] py-[13px] px-[27px] inline-flex text-[18px] rounded-xl text-white bg-[#f1a501] hover:bg-[#cd8c01] duration-200"
+                >Find out more</a
+              >
+              <a href="">
+                <span
+                  class="items-center justify-center w-[52px] h-[52px] rounded-full bg-[#df6951] hover:bg-[#be5945] duration-200 inline-flex"
+                  ><img src="src/img/play.svg" alt="" class="w-4" />
+                </span>
+                <span class="text-[#5e6282] font-medium ml-[10px]"
+                  >Play Demo</span
+                >
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section
+        class="pt-[40px] pb-[48px] px-[16px] lg:px-0 lg:pt-[120px] lg:pb-[80px] bg-[#fffefe]"
+      >
+        <div class="container text-center">
+          <div class="mb-16">
+            <h5 class="text-[18px] text-[#5e6282] font-bold uppercase mb-2">
+              Category
+            </h5>
+            <h3
+              class="text-[36px] lg:text-[52px] text-[#14183e] font-bold volkhov mb-2"
+            >
+              We Offer Best Services
+            </h3>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+            <div data-aos="fade-down" class="mb-12 px-[16px]">
+              <div
+                class="service-card p-[29px] flex items-center justify-center flex-col hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+              >
+                <img src="src/img/icon1.png" alt="" />
+                <h4 class="text-[20px] text-[#14183e] mb-4 font-bold">
+                  Calculated Weather
+                </h4>
+                <p class="text-[#5e6282] font-medium">
+                  Built Wicket longer admire do barton vanity itself do in it.
+                </p>
+              </div>
+            </div>
+            <div data-aos="fade-down" class="mb-12 px-[16px]">
+              <div
+                class="p-[29px] flex items-center justify-center flex-col hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+              >
+                <img src="src/img/icon2.png" alt="" />
+                <h4 class="text-[20px] text-[#14183e] mb-4 font-bold">
+                  Best Flights
+                </h4>
+                <p class="text-[#5e6282] font-medium">
+                  Engrossed listening. Park gate sell they west hard for the.
+                </p>
+              </div>
+            </div>
+            <div data-aos="fade-down" class="mb-12 px-[16px]">
+              <div
+                class="p-[29px] flex items-center justify-center flex-col hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+              >
+                <img src="src/img/icon3.png" alt="" />
+                <h4 class="text-[20px] text-[#14183e] mb-4 font-bold">
+                  Local Events
+                </h4>
+                <p class="text-[#5e6282] font-medium">
+                  Barton vanity itself do in it. Preferd to men it engrossed
+                  listening.
+                </p>
+              </div>
+            </div>
+            <div data-aos="fade-down" class="mb-12 px-[16px]">
+              <div
+                class="p-[29px] flex items-center justify-center flex-col hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+              >
+                <img src="src/img/icon4.png" alt="" />
+                <h4 class="text-[20px] text-[#14183e] mb-4 font-bold">
+                  Customization
+                </h4>
+                <p class="text-[#5e6282] font-medium">
+                  We deliver outsourced aviation services for military customers
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="pt-[40px] pb-[48px] px-[16px] lg:px-0 bg-[#f9f8f8] overflow-hidden"
+      >
+        <div class="container text-center">
+          <div class="mb-16">
+            <h5 class="text-[18px] text-[#5e6282] font-bold mb-2">
+              Top Selling
+            </h5>
+            <h3
+              class="text-[36px] lg:text-[52px] text-[#14183e] font-bold volkhov mb-2"
+            >
+              Top Destinations
+            </h3>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 relative z-50">
+            <div
+              data-aos="fade-right"
+              class="bg-white rounded-2xl hover:text-[#f1a501] overflow-hidden mx-4 mb-12"
+            >
+              <img src="src/img/dest1.jpg" alt="" class="w-[100%]" />
+              <div class="p-4 flex justify-center flex-col rounded-2xl">
+                <div
+                  class="flex flex-col items-start justify-between lg:flex-row mb-5 mt-3"
+                >
+                  <h4 class="text-[20px] text-[#5e6282] font-medium">
+                    Rome, Italty
+                  </h4>
+                  <span class="text-[#5e6282] text-[20px]">$5,42k</span>
+                </div>
+                <div class="flex items-center mb-2">
+                  <img src="src/img/navigation.svg" alt="" class="mr-4" />
+                  <span class="text-[#5e6282] font-medium">10 Days Trip</span>
+                </div>
+              </div>
+            </div>
+            <div
+              data-aos="fade-right"
+              class="bg-white rounded-2xl hover:text-[#f1a501] overflow-hidden mx-4 mb-12"
+            >
+              <img src="src/img/dest2.jpg" alt="" class="w-[100%]" />
+              <div class="p-4 flex justify-start flex-col rounded-2xl">
+                <div
+                  class="flex flex-col items-start justify-between lg:flex-row mb-5 mt-3"
+                >
+                  <h4 class="text-[20px] text-[#5e6282] font-medium">
+                    London, UK
+                  </h4>
+                  <span class="text-[#5e6282] text-[20px]">$4.2k</span>
+                </div>
+                <div class="flex items-center mb-2">
+                  <img src="src/img/navigation.svg" alt="" class="mr-4" />
+                  <span class="text-[#5e6282] font-medium">12 Days Trip</span>
+                </div>
+              </div>
+            </div>
+            <div
+              data-aos="fade-right"
+              class="bg-white rounded-2xl hover:text-[#f1a501] overflow-hidden mx-4 mb-12"
+            >
+              <img src="src/img/dest3.jpg" alt="" class="w-[100%]" />
+              <div class="p-4 flex justify-center flex-col rounded-2xl">
+                <div
+                  class="flex flex-col items-start justify-between lg:flex-row mb-5 mt-3"
+                >
+                  <h4 class="text-[20px] text-[#5e6282] font-medium">
+                    Full Europe
+                  </h4>
+                  <span class="text-[#5e6282] text-[20px]">$15k</span>
+                </div>
+                <div class="flex items-center mb-2">
+                  <img src="src/img/navigation.svg" alt="" class="mr-4" />
+                  <span class="text-[#5e6282] font-medium">28 Days Trip</span>
+                </div>
+              </div>
+            </div>
+            <img
+              src="src/img/shape (1).svg"
+              alt=""
+              class="absolute -right-5 bottom-2 -z-10 hidden lg:flex"
+            />
+          </div>
+        </div>
+      </section>
+      <section
+        class="pt-[40px] pb-[48px] px-[16px] lg:px-0 bg-[#f9f8f8] overflow-hidden"
+      >
+        <div class="container flex flex-col lg:flex-row">
+          <div class="lg:w-[45%]">
+            <div class="mb-[29px] px-[16px]">
+              <h5 class="text-[18px] text-[#5e6282] font-bold mb-2">
+                Testimonials
+              </h5>
+              <h3
+                class="text-[36px] lg:text-[52px] capitalize text-[#14183e] font-bold volkhov mb-2"
+              >
+                Book your next trip in 3 easy steps
+              </h3>
+            </div>
+            <div class="flex mb-[40px]">
+              <div
+                class="bg-[#f1a501] shrink-0 w-[54px] h-[54px] mr-[29px] flex items-center justify-center rounded-xl"
+              >
+                <img src="src/img/selection.svg" alt="" />
+              </div>
+              <div>
+                <h5 class="text-[#5e6282] font-semibold mb-2">
+                  Choose Destination
+                </h5>
+                <p class="text-[#5e6282] mb-4">
+                  Choose your favourite place. No matter where you travel inside
+                  the World.
+                </p>
+              </div>
+            </div>
+            <div class="flex mb-[40px]">
+              <div
+                class="bg-[#df6951] shrink-0 w-[54px] h-[54px] mr-[29px] flex items-center justify-center rounded-xl"
+              >
+                <img src="src/img/water-sport.svg" alt="" />
+              </div>
+              <div>
+                <h5 class="text-[#5e6282] font-semibold mb-2">Make Payment</h5>
+                <p class="text-[#5e6282] mb-4">
+                  After find your perfect spot, make your payment and get ready
+                  to travel.
+                </p>
+              </div>
+            </div>
+            <div class="flex mb-[40px]">
+              <div
+                class="bg-[#006380] shrink-0 w-[54px] h-[54px] mr-[29px] flex items-center justify-center rounded-xl"
+              >
+                <img src="src/img/taxi.svg" alt="" />
+              </div>
+              <div>
+                <h5 class="text-[#5e6282] font-semibold mb-2">
+                  Reach Airport on Selected Date
+                </h5>
+                <p class="text-[#5e6282] mb-4">
+                  Lastly, you have to arrive at the airport on time and enjoy
+                  the vacation.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="m-auto relative z-10">
+            <div class="absolute bottom-10 -right-45 -z-10">
+              <img src="src/img/bg.png" alt="" />
+            </div>
+            <div class="p-4 bg-white rounded-2xl">
+              <img
+                src="src/img/booking-img.jpg"
+                alt=""
+                class="pt-2 pb-[30px] rounded-3xl"
+              />
+              <h5 class="mb-2 text-[#14183e]">Trip To Greece</h5>
+              <p class="mb-4 text-[#5e6282]">14-29 June | by Robbin joseph</p>
+              <div class="flex gap-5 mb-[30px]">
+                <div
+                  class="bg-[#eeeeee] w-10 h-10 flex items-center justify-center rounded-full"
+                >
+                  <img src="src/img/leaf.svg" alt="" />
+                </div>
+                <div
+                  class="bg-[#eeeeee] w-10 h-10 flex items-center justify-center rounded-full"
+                >
+                  <img src="src/img/map.svg" alt="" />
+                </div>
+                <div
+                  class="bg-[#eeeeee] w-10 h-10 flex items-center justify-center rounded-full"
+                >
+                  <img src="src/img/send.svg" alt="" />
+                </div>
+              </div>
+              <div class="flex justify-between">
+                <div class="flex gap-3">
+                  <img src="src/img/building.svg" alt="" />
+                  <p class="text-[#5e6282]">24 people going</p>
+                </div>
+                <img src="src/img/heart.svg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="py-[80px] px-[16px] lg:px-0 bg-[#f9f8f8] overflow-hidden">
+        <div class="container">
+          <div class="flex flex-col lg:flex-row">
+            <div class="mb-[29px] lg:w-[45%] px-[16px]">
+              <h5 class="text-[18px] text-[#5e6282] font-bold mb-2">
+                Testimonials
+              </h5>
+              <h3
+                class="text-[36px] lg:text-[52px] capitalize text-[#14183e] font-bold volkhov mb-2"
+              >
+                What people say about Us.
+              </h3>
+            </div>
+            <div
+              class="text-[#5e6282] lg:mx-auto bg-white mx-[64px] p-[30px] relative lg:w-[40%] rounded-2xl"
+            >
+              <img
+                src="src/img/author3.png"
+                alt=""
+                class="absolute -top-9 -left-7 w-16"
+              />
+              <p class="font-medium mb-[30px]">
+                "On the Windows talking painted pasture yet its express parties
+                use. Sure last upon he same as knew next. Of believed or
+                diverted no."
+              </p>
+              <h5 class="font-semibold mb-2 text-[18px]">Kelly Willium</h5>
+              <p class="font-medium text-[14px]">Khulna, Bangladesh</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="container">
+        <div class="py-20 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+          <div data-aos="flip-right" class="px-4">
+            <img
+              src="src/img/1.png"
+              alt=""
+              class="p-4 hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+            />
+          </div>
+          <div data-aos="flip-right" class="px-4">
+            <img
+              src="src/img/2.png"
+              alt=""
+              class="p-4 hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+            />
+          </div>
+          <div data-aos="flip-right" class="px-4">
+            <img
+              src="src/img/3.png"
+              alt=""
+              class="p-4 hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+            />
+          </div>
+          <div data-aos="flip-right" class="px-4">
+            <img
+              src="src/img/4.png"
+              alt=""
+              class="p-4 hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+            />
+          </div>
+          <div data-aos="flip-right" class="px-4">
+            <img
+              src="src/img/5.png"
+              alt=""
+              class="p-4 hover:bg-white hover:shadow-[0_30px_60px_rgba(0,0,0,0.08)] rounded-2xl duration-200"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div
+          class="relative py-20 px-10 lg:px-0 mx-[65px] bg-[#f9f6fd] rounded-tl-[100px] text-center"
+        >
+          <div class="max-w-[700px] mx-auto">
+            <h2
+              class="text-[#5e6282] mb-[64px] font-semibold text-[23px] lg:text-[29px]"
+            >
+              Subscribe to get information, latest news and other interesting
+              offers about Cobham
+            </h2>
+            <div
+              class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3"
+            >
+              <div class="relative w-full">
+                <input
+                  type="text"
+                  placeholder="Enter email"
+                  class="w-full bg-white py-4 pr-4 pl-[48px] rounded-xl"
+                />
+                <img
+                  src="src/img/mail.svg"
+                  alt=""
+                  class="absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
+                />
+              </div>
+
+              <button
+                class="bg-[#ff866a] py-4 px-10 rounded-xl text-white sm:shrink-0"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
+          <img src="src/img/send.png" alt="" class="absolute -top-7 -right-7" />
+        </div>
+      </div>
+    </main>
+    <footer class="bg-white">
+      <div class="container mx-auto px-4 lg:px-0 py-16">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 items-start"
+        >
+          <div>
+            <a href="#" class="">
+              <img src="src/img/logo2.svg" alt="" />
+            </a>
+            <p class="mt-4 text-[#5e6282] leading-7 max-w-[260px]">
+              Book your trip in minute, get full Control for much longer.
+            </p>
+          </div>
+          <div>
+            <h4 class="text-[#14183e] font-bold text-[20px] mb-5">Company</h4>
+            <ul class="space-y-3 text-[#5e6282]">
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Mobile</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div>
+            <h4 class="text-[#14183e] font-bold text-[20px] mb-5">Contact</h4>
+            <ul class="space-y-3 text-[#5e6282]">
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Help/FAQ</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Press</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Affiliate</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- More -->
+          <div>
+            <h4 class="text-[#14183e] font-bold text-[20px] mb-5">More</h4>
+            <ul class="space-y-3 text-[#5e6282]">
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Airlinefees</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Airline</a
+                >
+              </li>
+              <li>
+                <a
+                  class="hover:text-[#f1a501] duration-200 text-[18px] font-medium"
+                  href="#"
+                  >Low fare tips</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:justify-self-end">
+            <div class="flex gap-4">
+              <a
+                href="#"
+                class="w-12 h-12 rounded-full bg-white shadow-[0_10px_25px_rgba(0,0,0,0.12)] flex items-center justify-center hover:-translate-y-0.5 duration-200"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="w-12 h-12 rounded-full bg-white shadow-[0_10px_25px_rgba(0,0,0,0.12)] flex items-center justify-center hover:-translate-y-0.5 duration-200"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a
+                href="#"
+                class="w-12 h-12 rounded-full bg-white shadow-[0_10px_25px_rgba(0,0,0,0.12)] flex items-center justify-center hover:-translate-y-0.5 duration-200"
+              >
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+            </div>
+
+            <h4 class="mt-6 text-[#14183e] font-semibold text-[18px]">
+              Discover our app
+            </h4>
+
+            <div class="mt-4 flex gap-3">
+              <a href="#" class="">
+                <img src="src/img/play-store.png" alt="" />
+              </a>
+
+              <a href="#" class="">
+                <img src="src/img/apple-store.png" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-center text-[#5e6282] mt-14">
+          All rights reserved@jadoo.co
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+    <script src="src/js/script.js"></script>
+  </body>
+</html>
